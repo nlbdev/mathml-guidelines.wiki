@@ -3,7 +3,7 @@
 ## About
 This repo is a collaboration between Nordic library organizations with focus on accessibility for the blind and visually impaired. The goal of this repo is to harmonize the markup rules for STEAM content so that we all use the same markup rules.
 
-### The organizations involved are:
+### Organizations
 
 - Norwegian Library of Talking Books and Braille (Norway)
 - Myndigheten för tillgängliga medier (Sweden)
